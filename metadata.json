@@ -1,0 +1,8 @@
+{
+  "name": "Хомяк Магнат",
+  "description": "Динамичная игра-кликер с хомяком: тапай монету, прокачивай биржу, открывай ранги и собирай комбо дня.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
